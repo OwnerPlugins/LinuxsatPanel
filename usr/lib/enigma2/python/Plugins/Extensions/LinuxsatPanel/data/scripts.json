@@ -686,9 +686,9 @@
         "cmd": "opkg update && opkg --force-reinstall --force-overwrite install ffmpeg gstplayer exteplayer3 enigma2-plugin-systemplugins-serviceapp"
       },
       {
-        "name": "Simple Zoom Panel",
-        "icon": "simplezoompanel.png",
-        "cmd": "wget -q https://raw.githubusercontent.com/Belfagor2005/SimpleZooomPanel/main/installer.sh -O - | /bin/sh"
+        "name": "Simply SportsBar SSB",
+        "icon": "SimplySportsBar-SSB.png",
+        "cmd": "wget -q \"https://raw.githubusercontent.com/Ahmed-Mohammed-Abbas/SimplySportsBar-SSB/main/installer.sh\" -O - | /bin/sh"
       },
       {
         "name": "Subsupport addon",

@@ -75,6 +75,11 @@
         "cmd": "wget -q https://raw.githubusercontent.com/Belfagor2005/HasBahCa/main/installer.sh -O - | /bin/sh"
       },
       {
+        "name": "HeadE2",
+        "icon": "HeadE2.png",
+        "cmd": "wget -q https://raw.githubusercontent.com/OwnerPlugins/HeadE2/main/installer.sh -O - | /bin/sh"
+      },
+      {
         "name": "Horoscope",
         "icon": "horoscope.png",
         "cmd": "wget -q https://raw.githubusercontent.com/Belfagor2005/Horoscope/main/installer.sh -O - | /bin/sh"

@@ -52,7 +52,7 @@
       {
         "name": "EPGImport Source",
         "icon": "epgsource.png",
-        "cmd": "wget -q \"https://raw.githubusercontent.com/Belfagor2005/EPGImport-99/main/installer_source.sh?inline=false\" -O - | /bin/sh"
+        "cmd": "wget -q https://raw.githubusercontent.com/Belfagor2005/EPGImport-99/main/installer_source.sh -O - | /bin/sh"
       },
       {
         "name": "Filmon",
@@ -167,7 +167,7 @@
       {
         "name": "TVGarden",
         "icon": "tvgarden.png",
-        "cmd": "wget -q \"https://raw.githubusercontent.com/Belfagor2005/TVGarden/main/installer.sh\" -O - | /bin/sh"
+        "cmd": "wget -q https://raw.githubusercontent.com/Belfagor2005/TVGarden/main/installer.sh -O - | /bin/sh"
       },
       {
         "name": "TvRaiPreview",
@@ -202,12 +202,12 @@
       {
         "name": "XC Diamond",
         "icon": "xc_diamond.png",
-        "cmd": "wget -q \"https://raw.githubusercontent.com/OwnerPlugins/XCDiamond/main/installer.sh?inline=false\" -O - | /bin/sh"
+        "cmd": "wget -q https://raw.githubusercontent.com/OwnerPlugins/XCDiamond/main/installer.sh -O - | /bin/sh"
       },
       {
         "name": "XC Forever",
         "icon": "xc.png",
-        "cmd": "wget -q \"https://raw.githubusercontent.com/Belfagor2005/xc_plugin_forever/main/installer.sh?inline=false\" -O - | /bin/sh"
+        "cmd": "wget -q https://raw.githubusercontent.com/Belfagor2005/xc_plugin_forever/main/installer.sh -O - | /bin/sh"
       },
       {
         "name": "XXX Plugin",

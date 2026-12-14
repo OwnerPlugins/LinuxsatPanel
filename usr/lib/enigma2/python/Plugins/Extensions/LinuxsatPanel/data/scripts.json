@@ -367,6 +367,11 @@
         "cmd": "wget -q https://raw.githubusercontent.com/ciefp/CiefpEasySetup/main/installer.sh -O - | /bin/sh"
       },
       {
+        "name": "CiefpBackup",
+        "icon": "CiefpBackup.png",
+        "cmd": "wget -q https://raw.githubusercontent.com/ciefp/CiefpBackup/main/installer.sh -O - | /bin/sh"
+      },
+      {
         "name": "CiefpPicturePlayer",
         "icon": "CiefpPicturePlayer.png",
         "cmd": "wget -q https://raw.githubusercontent.com/ciefp/CiefpPicturePlayer/main/installer.sh -O - | /bin/sh"

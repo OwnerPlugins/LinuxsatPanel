@@ -30,6 +30,11 @@
         "cmd": "wget -q https://raw.githubusercontent.com/Belfagor2005/Archimede-M3UConverter/main/installer.sh -O - | /bin/sh"
       },
       {
+        "name": "AstroSky",
+        "icon": "AstroSky.png",
+        "cmd": "wget -q https://raw.githubusercontent.com/Belfagor2005/AstroSky/main/installer.sh -O - | /bin/sh"
+      },
+      {
         "name": "Calendar",
         "icon": "calendar.png",
         "cmd": "wget -q https://raw.githubusercontent.com/Belfagor2005/Calendar/main/installer.sh -O - | /bin/sh"

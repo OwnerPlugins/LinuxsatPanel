@@ -539,23 +539,23 @@
       {
         "name": "E2player E2-MIRROR",
         "icon": "E2iPlayer.png",
-        "cmd": "wget -q \"https://raw.githubusercontent.com/oe-mirrors/e2iplayer/refs/heads/python3/e2iplayer_install.sh?inline=false\" -O - | /bin/sh"
+        "cmd": "wget -q https://raw.githubusercontent.com/oe-mirrors/e2iplayer/refs/heads/python3/e2iplayer_install.sh -O - | /bin/sh"
       },
       {
         "name": "E2player MAXBAMBY",
         "icon": "E2playerMAXBAMBY.png",
-        "cmd": "wget -q \"https://gitlab.com/maxbambi/e2iplayer/-/raw/master/install-e2iplayer.sh?inline=false\" -O - | /bin/sh"
+        "cmd": "wget -q https://gitlab.com/maxbambi/e2iplayer/-/raw/master/install-e2iplayer.sh -O - | /bin/sh"
       },
       {
         "name": "E2player ZADMARIO",
         "icon": "E2playerZADMARIO.png",
-        "cmd": "wget -q \"https://gitlab.com/zadmario/e2iplayer/-/raw/master/install-e2iplayer.sh?inline=false\" -O - | /bin/sh"
+        "cmd": "wget -q https://gitlab.com/zadmario/e2iplayer/-/raw/master/install-e2iplayer.sh -O - | /bin/sh"
       },
       {
         "name": "EPGImport - source",
         "icon": "epgsource.png",
         "keep_open": true,
-        "cmd": "wget -q \"https://raw.githubusercontent.com/Belfagor2005/EPGImport-99/main/installer_source.sh?inline=false\" -O - | /bin/sh"
+        "cmd": "wget -q https://raw.githubusercontent.com/Belfagor2005/EPGImport-99/main/installer_source.sh -O - | /bin/sh"
       },
       {
         "name": "FootOnsat",

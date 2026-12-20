@@ -427,6 +427,11 @@
         "cmd": "wget -q https://raw.githubusercontent.com/ciefp/CiefpSfiles/main/installer.sh -O - | /bin/sh"
       },
       {
+        "name": "CiefpAIAssistant",
+        "icon": "CiefpAIAssistant.png",
+        "cmd": "wget -q https://raw.githubusercontent.com/ciefp/CiefpAIAssistant/main/installer.sh -O - | /bin/sh"
+      },
+      {
         "name": "CiefpChannelHistory",
         "icon": "CiefpChannelHistory.png",
         "cmd": "wget -q https://raw.githubusercontent.com/ciefp/CiefpChannelHistory/main/installer.sh -O - | /bin/sh"

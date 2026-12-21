@@ -90,6 +90,12 @@
         "cmd": "wget -q https://raw.githubusercontent.com/Belfagor2005/Horoscope/main/installer.sh -O - | /bin/sh"
       },
       {
+        "name": "IPKMaker",
+        "icon": "IPKMaker.png",
+        "cmd": "wget -q --no-check-certificate https://raw.githubusercontent.com/Belfagor2005/IPKMaker/main/installer.sh -O - | /bin/sh"
+      },
+
+      {
         "name": "mmPicons",
         "icon": "mmpicons.png",
         "cmd": "wget -q https://raw.githubusercontent.com/Belfagor2005/mmPicons/main/installer.sh -O - | /bin/sh"

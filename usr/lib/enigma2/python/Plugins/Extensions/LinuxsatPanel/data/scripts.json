@@ -101,6 +101,11 @@
         "cmd": "wget -q https://raw.githubusercontent.com/Belfagor2005/mmPicons/main/installer.sh -O - | /bin/sh"
       },
       {
+        "name": "OpenVpnManager",
+        "icon": "OpenVpnManager.png",
+        "cmd": "wget -q --no-check-certificate "https://raw.githubusercontent.com/Belfagor2005/OpenVpnManager/main/installer.sh" -O - | /bin/sh"
+      },
+      {
         "name": "Oroscopo Italia",
         "icon": "oroscopoitalia.png",
         "cmd": "wget -q https://raw.githubusercontent.com/Belfagor2005/oroscopo_radioitalia/main/installer.sh -O - | /bin/sh"

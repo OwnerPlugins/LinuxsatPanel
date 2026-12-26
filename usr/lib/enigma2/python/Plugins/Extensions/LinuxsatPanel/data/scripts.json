@@ -52,7 +52,7 @@
       {
         "name": "EPGImport 99",
         "icon": "epgimport_99.png",
-        "cmd": "wget -q https://raw.githubusercontent.com/Belfagor2005/EPGImport-99/main/installer_source.sh -O - | /bin/bash"
+        "cmd": "wget -q https://raw.githubusercontent.com/Belfagor2005/EPGImport-99/main/installer.sh -O - | /bin/bash"
       },
       {
         "name": "EPGImport Source",
@@ -92,9 +92,8 @@
       {
         "name": "IPKMaker",
         "icon": "IPKMaker.png",
-        "cmd": "wget -q --no-check-certificate https://raw.githubusercontent.com/Belfagor2005/IPKMaker/main/installer.sh -O - | /bin/sh"
+        "cmd": "wget -q -O /tmp/ipkmaker.ipk https://raw.githubusercontent.com/OwnerPlugins/upload/main/oe2.0/lululla/enigma2-plugin-extensions-ipkmaker_1.0_all.ipk && opkg install --force-overwrite /tmp/ipkmaker.ipk"
       },
-
       {
         "name": "mmPicons",
         "icon": "mmpicons.png",
@@ -103,7 +102,7 @@
       {
         "name": "OpenVpnManager",
         "icon": "OpenVpnManager.png",
-        "cmd": "wget -q --no-check-certificate "https://raw.githubusercontent.com/Belfagor2005/OpenVpnManager/main/installer.sh" -O - | /bin/sh"
+        "cmd": "wget -q https://raw.githubusercontent.com/Belfagor2005/OpenVpnManager/main/installer.sh -O - | /bin/sh"
       },
       {
         "name": "Oroscopo Italia",
@@ -191,11 +190,6 @@
         "cmd": "wget -q https://raw.githubusercontent.com/Belfagor2005/tvRaiPreview/main/installer.sh -O - | /bin/sh"
       },
       {
-        "name": "TvSettings",
-        "icon": "tvsettings.png",
-        "cmd": "wget -q https://raw.githubusercontent.com/Belfagor2005/tvSettings/main/installer.sh -O - | /bin/sh"
-      },
-      {
         "name": "TvToM3u",
         "icon": "tvtom3u.png",
         "cmd": "wget -q https://raw.githubusercontent.com/Belfagor2005/TvToM3u/main/installer.sh -O - | /bin/sh"
@@ -235,7 +229,7 @@
       {
         "name": "Ciefpsettings Motor",
         "icon": "CiefpsettingsMotor.png",
-        "cmd": "wget https://raw.githubusercontent.com/ciefp/CiefpsettingsMotor/main/installer.sh -O - | /bin/sh"
+        "cmd": "wget -q https://raw.githubusercontent.com/ciefp/CiefpsettingsMotor/main/installer.sh -O - | /bin/sh"
       },
       {
         "name": "Ciefpsettings Panel",
@@ -487,7 +481,7 @@
       {
         "name": "Add Libssl Libcrypto",
         "icon": "AddLibssl.png",
-        "cmd": "wget -q \"https://raw.githubusercontent.com/Belfagor2005/LinuxsatPanel/main/usr/lib/enigma2/python/Plugins/Extensions/LinuxsatPanel/sh/Add_Libssl1_Libcrypto1.sh?inline=false\" -O - | /bin/sh"
+        "cmd": "wget -q \"https://raw.githubusercontent.com/Belfagor2005/LinuxsatPanel/b745fc204b766322b3f8a7d1e35b9c7ee8e5d649/usr/lib/enigma2/python/Plugins/Extensions/LinuxsatPanel/sh/Add_Libssl1_Libcrypto1.sh\" -O - | /bin/bash"
       },
       {
         "name": "Add Symlink Libssl",
@@ -497,12 +491,12 @@
       {
         "name": "Ajpanel AMAJamry",
         "icon": "Ajpanel.png",
-        "cmd": "wget \"https://raw.githubusercontent.com/biko-73/AjPanel/main/installer.sh?inline=false\" -O - | /bin/sh"
+        "cmd": "wget -q \"https://raw.githubusercontent.com/biko-73/AjPanel/main/installer.sh?inline=false\" -O - | /bin/bash"
       },
       {
         "name": "Arabic Savior",
         "icon": "arabicsav.png",
-        "cmd": "wget \"https://raw.githubusercontent.com/fairbird/ArabicSavior/main/installer.sh?inline=false\" -O - | /bin/sh"
+        "cmd": "wget -q \"https://raw.githubusercontent.com/fairbird/ArabicSavior/main/installer.sh?inline=false\" -O - | /bin/sh"
       },
       {
         "name": "Backsncovers",
@@ -512,7 +506,7 @@
       {
         "name": "Biss Feed Autokey",
         "icon": "BissFeedAutokey.png",
-        "cmd": "wget -q \"https://raw.githubusercontent.com/Belfagor2005/LinuxsatPanel/main/usr/lib/enigma2/python/Plugins/Extensions/LinuxsatPanel/sh/Bissfeedautokey.sh?inline=false\" -O - | /bin/sh"
+        "cmd": "wget -q \"https://raw.githubusercontent.com/Belfagor2005/LinuxsatPanel/027f67845257af9d953dd28d744d5246cc0b8fe6/usr/lib/enigma2/python/Plugins/Extensions/LinuxsatPanel/sh/Bissfeedautokey.sh\" -O - | /bin/bash"
       },
       {
         "name": "Cache Flush Pro",
@@ -527,25 +521,25 @@
       {
         "name": "Chocholousek Picons",
         "icon": "ChocholousekPicons.png",
-        "cmd": "wget -q \"https://raw.githubusercontent.com/Belfagor2005/LinuxsatPanel/main/usr/lib/enigma2/python/Plugins/Extensions/LinuxsatPanel/sh/Chocholousek_picons.sh?inline=false\" -O - | /bin/sh"
+        "cmd": "wget -q \"https://raw.githubusercontent.com/Belfagor2005/LinuxsatPanel/b745fc204b766322b3f8a7d1e35b9c7ee8e5d649/usr/lib/enigma2/python/Plugins/Extensions/LinuxsatPanel/sh/Chocholousek_picons.sh\" -O - | /bin/bash"
       },
       {
         "name": "Dns Cloudfaire",
         "icon": "DnsCloudfaire.png",
         "keep_open": true,
-        "cmd": "wget -q \"https://raw.githubusercontent.com/Belfagor2005/LinuxsatPanel/main/usr/lib/enigma2/python/Plugins/Extensions/LinuxsatPanel/sh/DnsCloudflare.sh?inline=false\" -O - | /bin/sh"
+        "cmd": "wget -q \"https://raw.githubusercontent.com/Belfagor2005/LinuxsatPanel/b745fc204b766322b3f8a7d1e35b9c7ee8e5d649/usr/lib/enigma2/python/Plugins/Extensions/LinuxsatPanel/sh/DnsCloudflare.sh\" -O - | /bin/bash"
       },
       {
         "name": "Dns Google",
         "icon": "DnsGoogle.png",
         "keep_open": true,
-        "cmd": "wget -q \"https://raw.githubusercontent.com/Belfagor2005/LinuxsatPanel/main/usr/lib/enigma2/python/Plugins/Extensions/LinuxsatPanel/sh/DnsGoogle.sh?inline=false\" -O - | /bin/sh"
+        "cmd": "wget -q \"https://raw.githubusercontent.com/Belfagor2005/LinuxsatPanel/b745fc204b766322b3f8a7d1e35b9c7ee8e5d649/usr/lib/enigma2/python/Plugins/Extensions/LinuxsatPanel/sh/DnsGoogle.sh\" -O - | /bin/bash"
       },
       {
         "name": "Dns Quad9",
         "icon": "DnsQuad9.png",
         "keep_open": true,
-        "cmd": "wget -q \"https://raw.githubusercontent.com/Belfagor2005/LinuxsatPanel/main/usr/lib/enigma2/python/Plugins/Extensions/LinuxsatPanel/sh/DnsQuad9.sh?inline=false\" -O - | /bin/sh"
+        "cmd": "wget -q \"https://raw.githubusercontent.com/Belfagor2005/LinuxsatPanel/b745fc204b766322b3f8a7d1e35b9c7ee8e5d649/usr/lib/enigma2/python/Plugins/Extensions/LinuxsatPanel/sh/DnsQuad9.sh\" -O - | /bin/bash"
       },
       {
         "name": "E2player BYKO-73",
@@ -581,12 +575,7 @@
       {
         "name": "History Zap Selector",
         "icon": "HistoryZapSelector.png",
-        "cmd": "wget -q \"https://raw.githubusercontent.com/Belfagor2005/LinuxsatPanel/main/usr/lib/enigma2/python/Plugins/Extensions/LinuxsatPanel/sh/Historyzapselector_dorik.sh?inline=false\" -O - | /bin/sh"
-      },
-      {
-        "name": "Ipaudio Pro",
-        "icon": "ipaudio.png",
-        "cmd": "wget -q \"https://raw.githubusercontent.com/Belfagor2005/LinuxsatPanel/main/usr/lib/enigma2/python/Plugins/Extensions/LinuxsatPanel/sh/Ipaudiopro_1.4.sh?inline=false\" -O - | /bin/sh"
+        "cmd": "wget -q \"https://raw.githubusercontent.com/Belfagor2005/LinuxsatPanel/b745fc204b766322b3f8a7d1e35b9c7ee8e5d649/usr/lib/enigma2/python/Plugins/Extensions/LinuxsatPanel/sh/Historyzapselector_dorik.sh\" -O - | /bin/bash"
       },
       {
         "name": "Keys Adder",
@@ -598,7 +587,7 @@
         "name": "Keys Update",
         "icon": "keys.png",
         "keep_open": true,
-        "cmd": "wget -q \"https://raw.githubusercontent.com/Belfagor2005/LinuxsatPanel/main/usr/lib/enigma2/python/Plugins/Extensions/LinuxsatPanel/sh/Keys_Updater.sh?inline=false\" -O - | /bin/sh"
+        "cmd": "wget -q \"https://raw.githubusercontent.com/Belfagor2005/LinuxsatPanel/b745fc204b766322b3f8a7d1e35b9c7ee8e5d649/usr/lib/enigma2/python/Plugins/Extensions/LinuxsatPanel/sh/Keys_Updater.sh\" -O - | /bin/bash"
       },
       {
         "name": "Lcn Scanner",
@@ -628,7 +617,7 @@
       {
         "name": "Moviebrowser",
         "icon": "moviebrowser.png",
-        "cmd": "wget -q https://raw.githubusercontent.com/Belfagor2005/MovieBrowser/main/installer.sh -O - | /bin/sh"
+        "cmd": "wget -q -O /tmp/moviebrowser.ipk https://raw.githubusercontent.com/OwnerPlugins/upload/main/oe2.0/plugin_iptv/enigma2-plugin-extensions-moviebrowser_4.4_all.ipk && opkg install --force-overwrite /tmp/moviebrowser.ipk"
       },
       {
         "name": "Multistalker Pro 1 Eliesat",
@@ -638,12 +627,12 @@
       {
         "name": "Multistalker Pro Emil",
         "icon": "MultistalkerPro.png",
-        "cmd": "wget -q \"https://raw.githubusercontent.com/OwnerPlugins/LinuxsatPanel/main/usr/lib/enigma2/python/Plugins/Extensions/LinuxsatPanel/sh/Multistalker_pro.sh?inline=false\" -O - | /bin/sh"
+        "cmd": "wget -q https://raw.githubusercontent.com/emilnabil/multi-stalkerpro/main/installer.sh -O - | /bin/bash"
       },
       {
         "name": "Multistalker Pro Ziko",
         "icon": "MultistalkerPro.png",
-        "cmd": "wget -q \"https://raw.githubusercontent.com/Belfagor2005/LinuxsatPanel/refs/heads/main/usr/lib/enigma2/python/Plugins/Extensions/LinuxsatPanel/sh/multisalker_pro12_eliesat.sh?inline=false\" -O - | /bin/sh;wget -q \"https://gitlab.com/hmeng80/extensions/-/raw/main/multistalker/portal/Portal_multistalker.sh?inline=false\" -O - | /bin/sh"
+        "cmd": "wget -q \"https://raw.githubusercontent.com/Belfagor2005/LinuxsatPanel/refs/heads/main/usr/lib/enigma2/python/Plugins/Extensions/LinuxsatPanel/sh/multisalker_pro12_eliesat.sh?inline=false\" -O - | /bin/bash; wget -q \"https://gitlab.com/hmeng80/extensions/-/raw/main/multistalker/portal/Portal_multistalker.sh?inline=false\" -O - | /bin/sh"
       },
       {
         "name": "New VirtualKeyboard",
@@ -653,22 +642,22 @@
       {
         "name": "Oscam Generator KINGOFSAT",
         "icon": "kingofsat.png",
-        "cmd": "wget -q \"https://raw.githubusercontent.com/Belfagor2005/LinuxsatPanel/main/usr/lib/enigma2/python/Plugins/Extensions/LinuxsatPanel/sh/Oscam_srvid_generator_kingofsat.sh?inline=false\" -O - | /bin/sh"
+        "cmd": "wget -q \"https://raw.githubusercontent.com/Belfagor2005/LinuxsatPanel/b745fc204b766322b3f8a7d1e35b9c7ee8e5d649/usr/lib/enigma2/python/Plugins/Extensions/LinuxsatPanel/sh/Oscam_srvid_generator_kingofsat.sh\" -O - | /bin/bash"
       },
       {
         "name": "Oscam Generator LINGSAT",
         "icon": "lingsat.png",
-        "cmd": "wget -q \"https://raw.githubusercontent.com/Belfagor2005/LinuxsatPanel/main/usr/lib/enigma2/python/Plugins/Extensions/LinuxsatPanel/sh/Oscam_srvid_generator_lyngsat.sh?inline=false\" -O - | /bin/sh"
+        "cmd": "wget -q \"https://raw.githubusercontent.com/Belfagor2005/LinuxsatPanel/b745fc204b766322b3f8a7d1e35b9c7ee8e5d649/usr/lib/enigma2/python/Plugins/Extensions/LinuxsatPanel/sh/Oscam_srvid_generator_lyngsat.sh\" -O - | /bin/bash"
       },
       {
         "name": "Oscam Generator SATELINATV",
         "icon": "satelinatv.png",
-        "cmd": "wget -q \"https://raw.githubusercontent.com/Belfagor2005/LinuxsatPanel/main/usr/lib/enigma2/python/Plugins/Extensions/LinuxsatPanel/sh/Oscam_srvid_generator_satelitnatv.sh?inline=false\" -O - | /bin/sh"
+        "cmd": "wget -q \"https://raw.githubusercontent.com/Belfagor2005/LinuxsatPanel/b745fc204b766322b3f8a7d1e35b9c7ee8e5d649/usr/lib/enigma2/python/Plugins/Extensions/LinuxsatPanel/sh/Oscam_srvid_generator_satelitnatv.sh\" -O - | /bin/bash"
       },
       {
         "name": "Oscam Generator TWOJEIP",
         "icon": "twojeip.png",
-        "cmd": "wget -q \"https://raw.githubusercontent.com/Belfagor2005/LinuxsatPanel/main/usr/lib/enigma2/python/Plugins/Extensions/LinuxsatPanel/sh/Oscam_srvid_generator_twojeip.sh?inline=false\" -O - | /bin/sh"
+        "cmd": "wget -q \"https://raw.githubusercontent.com/Belfagor2005/LinuxsatPanel/b745fc204b766322b3f8a7d1e35b9c7ee8e5d649/usr/lib/enigma2/python/Plugins/Extensions/LinuxsatPanel/sh/Oscam_srvid_generator_twojeip.sh\" -O - | /bin/bash"
       },
       {
         "name": "Pluto TV Cockpit",
@@ -678,7 +667,7 @@
       {
         "name": "PomBiss",
         "icon": "pombiss.png",
-        "cmd": "wget -q --no-check-certificate https://raw.githubusercontent.com/Shr776/PomBiss/main/installer.sh -O - | /bin/sh"
+        "cmd": "wget -q https://raw.githubusercontent.com/Shr776/PomBiss/main/installer.sh -O - | /bin/sh"
       },
       {
         "name": "Quicksignal Raed",
@@ -709,7 +698,7 @@
         "name": "Send Emm",
         "icon": "SendEmm.png",
         "keep_open": true,
-        "cmd": "wget -q \"https://raw.githubusercontent.com/Belfagor2005/LinuxsatPanel/main/usr/lib/enigma2/python/Plugins/Extensions/LinuxsatPanel/sh/Emm_Sender.sh?inline=false\" -O - | /bin/sh"
+        "cmd": "wget -q \"https://raw.githubusercontent.com/Belfagor2005/LinuxsatPanel/main/usr/lib/enigma2/python/Plugins/Extensions/LinuxsatPanel/sh/Emm_Sender.sh?inline=false\" -O - | /bin/bash"
       },
       {
         "name": "ServiceApp Exteplayer",
@@ -739,7 +728,7 @@
       {
         "name": "WireGuard Vpn",
         "icon": "WireGuard.png",
-        "cmd": "wget -qO- \"https://raw.githubusercontent.com/m4dhouse/Wireguard-Vpn/python-3.12/WireGuard.sh\" -O -  | /bin/sh"
+        "cmd": "wget -q \"https://raw.githubusercontent.com/m4dhouse/Wireguard-Vpn/python-3.12/WireGuard.sh\" -O - | /bin/bash"
       },
       {
         "name": "Xstreamity",
@@ -749,7 +738,7 @@
       {
         "name": "Xtraevent",
         "icon": "xtraevent.png",
-        "cmd": "wget -q \"https://raw.githubusercontent.com/Belfagor2005/LinuxsatPanel/main/usr/lib/enigma2/python/Plugins/Extensions/LinuxsatPanel/sh/Xtraevent.sh?inline=false\" -O - | /bin/sh"
+        "cmd": "wget -q https://raw.githubusercontent.com/popking159/xtraeventplugin/main/xtraevent-install.sh -O - | /bin/sh"
       }
     ]
   }

@@ -229,7 +229,7 @@
       {
         "name": "Ciefpsettings Motor",
         "icon": "CiefpsettingsMotor.png",
-        "cmd": "wget -q https://raw.githubusercontent.com/ciefp/CiefpsettingsMotor/main/installer.sh -O - | /bin/sh"
+        "cmd": "wget https://raw.githubusercontent.com/ciefp/CiefpsettingsMotor/main/installer.sh -O - | /bin/sh"
       },
       {
         "name": "Ciefpsettings Panel",

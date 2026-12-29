@@ -20,7 +20,7 @@ msgid "[Checkskin] This operation checks if the skin has its components (is not 
 msgstr "[Checkskin] Met deze handeling wordt gecontroleerd of de skin zijn componenten heeft (weet niet zeker)..\nWil je echt doorgaan?"
 
 msgid "%s"
-msgstr "%S"
+msgstr "%s"
 
 msgid "A coffee costs nothing.\n\n"
 msgstr "Een kopje koffie kost niets.\n\n"
@@ -146,7 +146,7 @@ msgid "Execution progress\n\n"
 msgstr "Voortgang van uitvoering\n\n"
 
 msgid "Exit"
-msgstr "Uitgang"
+msgstr "Afsluiten"
 
 msgid "Failed to fetch update information. Please check your internet connection."
 msgstr "Kan update-informatie niet ophalen. Controleer uw internetverbinding."
@@ -368,7 +368,7 @@ msgid "Restart enigma"
 msgstr "Start enigma opnieuw"
 
 msgid "Save"
-msgstr "Redden"
+msgstr "Opslaan"
 
 msgid "Script"
 msgstr "Script"
@@ -380,7 +380,7 @@ msgid "SD Provisionals"
 msgstr "Voorlopige SD's"
 
 msgid "Search"
-msgstr "Zoekopdracht"
+msgstr "Zoeken"
 
 msgid "Search addon..."
 msgstr "Add-on zoeken..."
@@ -507,4 +507,3 @@ msgstr "Update voltooid! Het paneel wordt nu opnieuw geladen."
 
 msgid "Update failed! Please try again later."
 msgstr "Update mislukt! Probeer het later opnieuw."
-

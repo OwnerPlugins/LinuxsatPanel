@@ -170,7 +170,7 @@ msgstr ""
 "\n"
 
 msgid "Exit"
-msgstr "Wyjście"
+msgstr "Wyjdź"
 
 msgid ""
 "Failed to fetch update information. Please check your internet connection."
@@ -489,10 +489,10 @@ msgid "Restart enigma"
 msgstr "Ponowne uruchomienie enigmy"
 
 msgid "Save"
-msgstr "Ratować"
+msgstr "Zapisz"
 
 msgid "Script"
-msgstr "Scenariusz"
+msgstr "Skrypt"
 
 msgid ""
 "scripts.json not found or invalid!\n"

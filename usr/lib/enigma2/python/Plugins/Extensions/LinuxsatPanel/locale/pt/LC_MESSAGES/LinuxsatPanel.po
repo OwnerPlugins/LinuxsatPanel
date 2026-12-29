@@ -146,7 +146,7 @@ msgid "Execution progress\n\n"
 msgstr "Progresso da execução\n\n"
 
 msgid "Exit"
-msgstr "Saída"
+msgstr "Sair"
 
 msgid "Failed to fetch update information. Please check your internet connection."
 msgstr "Falha ao buscar informações de atualização. Verifique sua conexão com a Internet."
@@ -368,10 +368,10 @@ msgid "Restart enigma"
 msgstr "Reinicie o enigma"
 
 msgid "Save"
-msgstr "Salvar"
+msgstr "Guardar"
 
 msgid "Script"
-msgstr "Roteiro"
+msgstr "Script"
 
 msgid "scripts.json not found or invalid!\nCheck your connection or the local file."
 msgstr "scripts.json não encontrado ou inválido!\nVerifique sua conexão ou o arquivo local."
@@ -507,4 +507,3 @@ msgstr "Atualização concluída! O painel agora será recarregado."
 
 msgid "Update failed! Please try again later."
 msgstr "Falha na atualização! Por favor, tente novamente mais tarde."
-

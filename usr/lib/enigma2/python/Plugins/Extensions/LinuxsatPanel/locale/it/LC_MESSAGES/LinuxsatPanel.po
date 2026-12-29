@@ -62,7 +62,7 @@ msgid "Collecting system information..."
 msgstr "Raccolta informazioni di sistema..."
 
 msgid "Commit History"
-msgstr "Impegna la storia"
+msgstr "Cronologia dei commit"
 
 msgid "Congrats! You already have the latest version..."
 msgstr "Congratulazioni! Hai già l'ultima versione..."
@@ -371,7 +371,7 @@ msgid "Save"
 msgstr "Salva"
 
 msgid "Script"
-msgstr "Copione"
+msgstr "Script"
 
 msgid "scripts.json not found or invalid!\nCheck your connection or the local file."
 msgstr "scripts.json non trovato o non valido!\nControlla la connessione o il file locale."
@@ -380,10 +380,10 @@ msgid "SD Provisionals"
 msgstr "Provvisori SD"
 
 msgid "Search"
-msgstr "Ricerca"
+msgstr "Cerca"
 
 msgid "Search addon..."
-msgstr "Componente aggiuntivo di ricerca..."
+msgstr "Cerca addon..."
 
 msgid "Search: %s"
 msgstr "Cerca: %s"
@@ -507,4 +507,3 @@ msgstr "Aggiornamento completato! Il pannello verrà ora ricaricato."
 
 msgid "Update failed! Please try again later."
 msgstr "Aggiornamento non riuscito! Per favore riprova più tardi."
-

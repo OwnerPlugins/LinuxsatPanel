@@ -371,7 +371,7 @@ msgid "Save"
 msgstr "Enregistrer"
 
 msgid "Script"
-msgstr "Scénario"
+msgstr "Script"
 
 msgid "scripts.json not found or invalid!\nCheck your connection or the local file."
 msgstr "scripts.json introuvable ou invalide !\nVérifiez votre connexion ou le fichier local."
@@ -507,4 +507,3 @@ msgstr "Mise à jour terminée ! Le panneau va maintenant se recharger."
 
 msgid "Update failed! Please try again later."
 msgstr "La mise à jour a échoué ! Veuillez réessayer plus tard."
-

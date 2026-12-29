@@ -1,7 +1,7 @@
 #!/bin/bash
 
-version="3.1.0"
-changelog='Fixed flickering on OpenPLi: opaque backgrounds already in the right size'
+version="3.1.1"
+changelog='- Fixed crash in some languages caused by broken translations'
 
 TMPPATH=/tmp/LinuxsatPanel-install
 FILEPATH=/tmp/LinuxsatPanel-main.tar.gz

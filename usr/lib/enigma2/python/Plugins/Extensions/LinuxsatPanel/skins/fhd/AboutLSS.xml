@@ -1,6 +1,6 @@
 <!-- by lululla 01072024 -->
 <screen name="AboutLSS" position="center,center" size="1920,1080" title="Linuxsat Addons Setup">
-	<ePixmap position="0,0" zPosition="-1" size="1920,1080" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/LinuxsatPanel/icons2/panel3.png" alphatest="blend" />
+	<ePixmap position="0,0" zPosition="-1" size="1920,1080" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/LinuxsatPanel/icons2/panel3.png" alphatest="off" />
     <ePixmap position="1219,256" size="150,150" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/LinuxsatPanel/icons2/pic_frame2.png" zPosition="3" alphatest="on" />
 	<ePixmap position="1219,256" zPosition="2" size="150,150" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/LinuxsatPanel/LSicons2/oe2.0.png" alphatest="blend" />
 	<eLabel position="0,0" zPosition="-10" size="1920,1080" backgroundColor="black" />

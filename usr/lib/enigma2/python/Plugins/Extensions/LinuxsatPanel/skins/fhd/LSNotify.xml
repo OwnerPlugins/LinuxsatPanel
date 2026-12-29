@@ -1,6 +1,6 @@
 <!-- by lululla 01072024 -->
 <screen name="LSNotify" position="center,center" size="1920,1080" title="Linuxsat Notifications">
-	<ePixmap position="0,0" zPosition="0" size="1920,1080" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/LinuxsatPanel/icons2/panel2.png" backgroundColor="#25062748" alphatest="on" />
+	<ePixmap position="0,0" zPosition="0" size="1920,1080" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/LinuxsatPanel/icons2/panel2.png" backgroundColor="#25062748" alphatest="off" />
 	<eLabel position="0,0" zPosition="-10" size="1920,1080" backgroundColor="black" />
 	<!-- list -->
 	<widget name="list" position="80,258" size="1000,650" scrollbarMode="showOnDemand" zPosition="4" backgroundColor="#54111112" foregroundColor="white" backgroundColorSelected="#54111112" foregroundColorSelected="#fec51b" scrollbarForegroundColor="#ffffff" scrollbarBorderWidth="1" scrollbarBorderColor="#ffffff" scrollbarWidth="8" />

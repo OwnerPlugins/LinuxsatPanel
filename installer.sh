@@ -1,7 +1,7 @@
 #!/bin/bash
 
-version="3.0.9"
-changelog="\n--New: Top bar with addon search and notification bell\n--New: Bell badge shows new addons/updates from GitHub, checked at startup and every 15 min\n--New: Clickable Commit History - OK installs the packages of a commit\n--New: Hide/show automatic commits (bots and merges)\n--New: One search for catalog, LulullaScript, Ciefp and Script Installer, with recent searches\n--New: YELLOW key opens notifications, CH+/CH- change page\n--New: GioppyGio settings in Channel List\n--Fixed: Ciefp settings list (GitHub page changed, now read via GitHub API)\n--Fixed: Update check timer in Information screen\n--Removed: Cyrus and Vhannibal Tek settings (sources no longer working)"
+version="3.1.0"
+changelog='Fixed flickering on OpenPLi: opaque backgrounds already in the right size'
 
 TMPPATH=/tmp/LinuxsatPanel-install
 FILEPATH=/tmp/LinuxsatPanel-main.tar.gz

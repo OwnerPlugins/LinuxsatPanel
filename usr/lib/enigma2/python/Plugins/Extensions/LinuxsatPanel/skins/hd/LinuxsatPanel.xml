@@ -1,6 +1,6 @@
 <!-- by lululla 01072024 -->
 <screen name="LinuxsatPanel" position="0,0" size="1280,720" title="Linuxsat Addons Setup">
-	<ePixmap position="0,0" zPosition="-1" size="1280,720" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/LinuxsatPanel/icons/panel.png" backgroundColor="#25062748" alphatest="on" />
+	<ePixmap position="0,0" zPosition="-1" size="1280,720" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/LinuxsatPanel/icons/panel.png" backgroundColor="#25062748" alphatest="off" />
 	<eLabel position="0,0" zPosition="-10" size="1280,720" backgroundColor="black" />
 	<widget name="info" position="775,165" zPosition="4" size="340,60" font="lsat; 24" foregroundColor="#0049bbff" backgroundColor="#40000000" transparent="1" halign="left" valign="center" />
 	<widget name="sort" position="836,651" zPosition="4" size="429,44" font="lsat; 24" foregroundColor="#0049bbff" backgroundColor="dark" transparent="1" halign="left" valign="center" />

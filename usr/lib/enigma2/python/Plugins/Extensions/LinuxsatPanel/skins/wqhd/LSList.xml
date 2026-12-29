@@ -1,6 +1,6 @@
 <!-- by lululla 01072024 -->
 <screen name="LSList" position="center,center" size="2560,1440" title="Linuxsat Addons Setup">
-  <ePixmap position="0,0" zPosition="0" size="2560,1440" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/LinuxsatPanel/icons3/panel2.png" scale="1" backgroundColor="#25062748" alphatest="on" />
+  <ePixmap position="0,0" zPosition="0" size="2560,1440" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/LinuxsatPanel/icons3/panel2.png" scale="1" backgroundColor="#25062748" alphatest="off" />
   <eLabel position="0,0" zPosition="-10" size="2560,1440" backgroundColor="black" />
   <!-- list -->
   <widget name="list" position="107,344" size="1333,867" scrollbarMode="showOnDemand" zPosition="4" backgroundColor="#54111112" foregroundColor="white" backgroundColorSelected="#1f4e79" foregroundColorSelected="#ffffff" scrollbarForegroundColor="#ffffff" scrollbarBorderWidth="1" scrollbarBorderColor="#ffffff" scrollbarWidth="11" />

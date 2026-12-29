@@ -12,12 +12,13 @@ from os.path import exists, dirname, join
 from os import popen, environ, statvfs, system
 import gettext
 import sys
+from .safe_text import checked
 
 __author__ = "Lululla"
 __email__ = "ekekaz@gmail.com"
 __copyright__ = 'Copyright (c) 2024 Lululla'
 __license__ = "GPL-v2"
-__version__ = "3.1.0"
+__version__ = "3.1.1"
 
 
 # ─── JSON scripts config ─────────────────────────────────────────────
@@ -287,12 +288,13 @@ def localeInit():
 
 if isDreamOS:
     def _(txt):
-        return gettext.dgettext(PluginLanguageDomain, txt) if txt else ""
+        return checked(txt, gettext.dgettext(
+            PluginLanguageDomain, txt)) if txt else ""
 else:
     def _(txt):
         translated = gettext.dgettext(PluginLanguageDomain, txt)
         if translated:
-            return translated
+            return checked(txt, translated)
         else:
             print(("[%s] fallback to default translation for %s" %
                   (PluginLanguageDomain, txt)))

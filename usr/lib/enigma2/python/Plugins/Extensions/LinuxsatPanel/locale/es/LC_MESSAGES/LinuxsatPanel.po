@@ -368,10 +368,10 @@ msgid "Restart enigma"
 msgstr "Reiniciar enigma"
 
 msgid "Save"
-msgstr "Ahorrar"
+msgstr "Guardar"
 
 msgid "Script"
-msgstr "Guion"
+msgstr "Script"
 
 msgid "scripts.json not found or invalid!\nCheck your connection or the local file."
 msgstr "¡scripts.json no encontrado o no es válido!\nCompruebe su conexión o el archivo local."
@@ -507,4 +507,3 @@ msgstr "¡Actualización completada! El panel ahora se recargará."
 
 msgid "Update failed! Please try again later."
 msgstr "¡La actualización falló! Inténtelo de nuevo más tarde."
-

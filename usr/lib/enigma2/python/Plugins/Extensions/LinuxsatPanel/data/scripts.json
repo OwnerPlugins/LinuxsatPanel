@@ -110,6 +110,11 @@
         "cmd": "wget -q https://raw.githubusercontent.com/Belfagor2005/oroscopo_radioitalia/main/installer.sh -O - | /bin/sh"
       },
       {
+        "name": "Oscam Manager",
+        "icon": "OscamManager.png",
+        "cmd": "wget -q https://raw.githubusercontent.com/Belfagor2005/OscamManager/main/installer.sh -O - | /bin/sh"
+      },
+      {
         "name": "Parsa Tv",
         "icon": "parsatv.png",
         "cmd": "wget -q https://raw.githubusercontent.com/Belfagor2005/tvParsa/main/installer.sh -O - | /bin/sh"
